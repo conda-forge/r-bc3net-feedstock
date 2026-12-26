@@ -3,7 +3,7 @@
 
 package:
   name: r-bc3net
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 56e097d82569d9cefe30d9c255542dde201b1ac0919eb6f979cbb8be53968b90
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
